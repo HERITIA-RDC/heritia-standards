@@ -1,1 +1,98 @@
+name: "Recherche"
+description: "Créer une tâche de recherche ou de collecte d'informations."
+title: "[RESEARCH] "
+labels: ["research"]
 
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de compléter ce formulaire avant de lancer une nouvelle recherche.
+        L'objectif est de garantir des recherches organisées, fiables et exploitables.
+
+  - type: input
+    id: subject
+    attributes:
+      label: Sujet de la recherche
+      description: Indiquez clairement le sujet étudié.
+      placeholder: "Exemple : Royaume Kongo au XVe siècle"
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objectif
+      description: Quel est le but de cette recherche ?
+      placeholder: "Décrivez les informations attendues..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Catégorie
+      options:
+        - Histoire
+        - Culture
+        - Patrimoine
+        - Personnalité
+        - Géographie
+        - Événement
+        - Langue
+        - Tradition
+        - Faune et flore
+        - Technologie
+        - Autre
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources de référence
+      description: Ajoutez les livres, articles, sites officiels ou autres références utiles.
+      placeholder: |
+        - Livre :
+        - Site officiel :
+        - Article :
+        - Archive :
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Résultat attendu
+      description: Que devra produire cette recherche ?
+      placeholder: |
+        Exemple :
+        - Résumé
+        - Chronologie
+        - Images
+        - Sources vérifiées
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priorité
+      options:
+        - Faible
+        - Moyenne
+        - Élevée
+        - Critique
+      default: 1
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Vérification
+      options:
+        - label: J'ai vérifié que cette recherche n'existe pas déjà.
+          required: true
+        - label: Je m'engage à utiliser des sources fiables et vérifiables.
+          required: true
