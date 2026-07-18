@@ -1,1 +1,30 @@
+# ===================================
+# HERITIA CODEOWNERS
+# ===================================
 
+# Par défaut
+* @HERITIA/core-team
+
+# Documentation
+/docs/ @HERITIA/documentation-team
+
+# Frontend
+/web/ @HERITIA/frontend-team
+
+# Backend
+/api/ @HERITIA/backend-team
+
+# Design
+/design/ @HERITIA/design-team
+
+# Intelligence Artificielle
+/ai/ @HERITIA/ai-team
+
+# Infrastructure
+/.github/ @HERITIA/devops-team
+
+# Standards
+/templates/ @HERITIA/core-team
+
+# Configuration
+/labels/ @HERITIA/devops-team
