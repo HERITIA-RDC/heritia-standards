@@ -1,1 +1,104 @@
+name: "✨ Nouvelle fonctionnalité"
+description: "Proposer ou planifier une nouvelle fonctionnalité."
+title: "[FEATURE] "
+labels: ["feature"]
 
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Décrivez clairement la fonctionnalité proposée.
+        Plus les informations sont précises, plus le développement sera simple.
+
+  - type: input
+    id: feature-name
+    attributes:
+      label: Nom de la fonctionnalité
+      placeholder: Exemple : Système de favoris
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objectif
+      description: Quel problème cette fonctionnalité résout-elle ?
+      placeholder: Décrivez l'objectif...
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description détaillée
+      description: Expliquez le fonctionnement attendu.
+      placeholder: Décrivez le comportement souhaité...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module concerné
+      options:
+        - Authentification
+        - Profil
+        - Explorer
+        - Articles
+        - Musée
+        - Interactif
+        - Chronologie
+        - Expéditions
+        - Quiz
+        - Badges
+        - Passeport culturel
+        - Gardien numérique
+        - Recherche
+        - Communautés
+        - Administration
+        - Internationalisation
+        - Infrastructure
+        - Autre
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priorité
+      options:
+        - Faible
+        - Moyenne
+        - Élevée
+        - Critique
+      default: 1
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critères de validation
+      description: Comment saurons-nous que cette fonctionnalité est terminée ?
+      placeholder: |
+        - [ ] Critère 1
+        - [ ] Critère 2
+        - [ ] Critère 3
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Références (optionnel)
+      description: Ajoutez des liens, des maquettes Figma ou toute autre ressource utile.
+
+  - type: checkboxes
+    id: verification
+    attributes:
+      label: Vérification
+      options:
+        - label: Cette fonctionnalité n'existe pas déjà.
+          required: true
+        - label: Les informations fournies sont suffisantes pour commencer le développement.
+          required: true
