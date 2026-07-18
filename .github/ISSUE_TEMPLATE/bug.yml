@@ -1,1 +1,91 @@
+name: "🐞 Signaler un bug"
+description: "Créer une tâche pour corriger un problème ou un dysfonctionnement."
+title: "[BUG] "
+labels:
 
+* bug
+
+body:
+
+* type: textarea
+  id: description
+  attributes:
+  label: Description du problème
+  description: Décrivez clairement le problème rencontré.
+  placeholder: Expliquez le bug...
+  validations:
+  required: true
+
+* type: textarea
+  id: reproduction
+  attributes:
+  label: Étapes pour reproduire
+  description: Indiquez les étapes permettant de reproduire le bug.
+  placeholder: |
+  1.
+  2.
+  3.
+  validations:
+  required: true
+
+* type: textarea
+  id: expected
+  attributes:
+  label: Résultat attendu
+  description: Quel comportement devrait normalement se produire ?
+  placeholder: Décrivez le résultat attendu...
+  validations:
+  required: true
+
+* type: textarea
+  id: actual
+  attributes:
+  label: Résultat obtenu
+  description: Quel est le comportement observé actuellement ?
+  placeholder: Décrivez le résultat actuel...
+  validations:
+  required: true
+
+* type: textarea
+  id: screenshots
+  attributes:
+  label: Captures d'écran (optionnel)
+  description: Ajoutez des captures d'écran si elles peuvent aider.
+
+* type: dropdown
+  id: priority
+  attributes:
+  label: Priorité
+  options:
+  - Faible
+  - Moyenne
+  - Élevée
+  - Critique
+  validations:
+  required: true
+
+* type: dropdown
+  id: module
+  attributes:
+  label: Module concerné
+  options:
+  - Authentification
+  - Profil
+  - Explorer
+  - Articles
+  - Musée
+  - Interactif
+  - Chronologie
+  - Expéditions
+  - Quiz
+  - Badges
+  - Passeport culturel
+  - Gardien numérique
+  - Recherche
+  - Communautés
+  - Administration
+  - Internationalisation
+  - Infrastructure
+  - Autre
+  validations:
+  required: true
