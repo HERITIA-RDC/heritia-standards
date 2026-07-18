@@ -1,5 +1,5 @@
 name: "Nouvelle fonctionnalité"
-description: "Proposer ou planifier une nouvelle fonctionnalité."
+description: "Proposer une nouvelle fonctionnalité."
 title: "[FEATURE] "
 labels: ["feature"]
 
@@ -7,71 +7,32 @@ body:
   - type: markdown
     attributes:
       value: |
-        Décrivez clairement la fonctionnalité proposée.
-        Plus les informations sont précises, plus le développement sera simple.
+        Merci de compléter ce formulaire avant de créer votre demande.
 
   - type: input
-    id: feature-name
+    id: feature_name
     attributes:
       label: Nom de la fonctionnalité
-      placeholder: 'Exemple : Système de favoris'
+      description: Nom court et explicite.
+      placeholder: "Exemple : Système de favoris"
     validations:
       required: true
 
   - type: textarea
-    id: objective
+    id: problem
     attributes:
-      label: Objectif
-      description: Quel problème cette fonctionnalité résout-elle ?
-      placeholder: Décrivez l'objectif...
+      label: Problème à résoudre
+      description: Quel besoin ou problème cette fonctionnalité répond-elle ?
+      placeholder: "Décrivez le problème..."
     validations:
       required: true
 
   - type: textarea
-    id: description
+    id: solution
     attributes:
-      label: Description détaillée
-      description: Expliquez le fonctionnement attendu.
-      placeholder: Décrivez le comportement souhaité...
-    validations:
-      required: true
-
-  - type: dropdown
-    id: module
-    attributes:
-      label: Module concerné
-      options:
-        - Authentification
-        - Profil
-        - Explorer
-        - Articles
-        - Musée
-        - Interactif
-        - Chronologie
-        - Expéditions
-        - Quiz
-        - Badges
-        - Passeport culturel
-        - Gardien numérique
-        - Recherche
-        - Communautés
-        - Administration
-        - Internationalisation
-        - Infrastructure
-        - Autre
-    validations:
-      required: true
-
-  - type: dropdown
-    id: priority
-    attributes:
-      label: Priorité
-      options:
-        - Faible
-        - Moyenne
-        - Élevée
-        - Critique
-      default: 1
+      label: Solution proposée
+      description: Décrivez le comportement attendu.
+      placeholder: "Expliquez la fonctionnalité..."
     validations:
       required: true
 
@@ -79,26 +40,27 @@ body:
     id: acceptance
     attributes:
       label: Critères de validation
-      description: Comment saurons-nous que cette fonctionnalité est terminée ?
-      placeholder: |
-        - [ ] Critère 1
-        - [ ] Critère 2
-        - [ ] Critère 3
+      description: Comment vérifier que cette fonctionnalité est terminée ?
+      value: |
+        - [ ]
+        - [ ]
+        - [ ]
     validations:
       required: true
 
   - type: textarea
     id: references
     attributes:
-      label: Références (optionnel)
-      description: Ajoutez des liens, des maquettes Figma ou toute autre ressource utile.
+      label: Références
+      description: Liens, maquettes Figma, captures d'écran ou autres ressources.
+      placeholder: "Ajoutez les références utiles..."
 
   - type: checkboxes
-    id: verification
+    id: confirmation
     attributes:
       label: Vérification
       options:
-        - label: Cette fonctionnalité n'existe pas déjà.
+        - label: J'ai vérifié qu'aucune Issue similaire n'existe déjà.
           required: true
-        - label: Les informations fournies sont suffisantes pour commencer le développement.
+        - label: Les informations fournies sont suffisamment complètes.
           required: true
