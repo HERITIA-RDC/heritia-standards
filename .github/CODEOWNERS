@@ -1,30 +1,26 @@
-# ===================================
-# HERITIA CODEOWNERS
-# ===================================
+# =====================================================
+# HERITIA Standards - CODEOWNERS
+# =====================================================
+# Ce fichier définit les équipes responsables des
+# différentes parties du repository.
+# Les reviewers sont automatiquement demandés
+# lors des Pull Requests.
+# =====================================================
 
-# Par défaut
-* @HERITIA/core-team
+# Responsable par défaut
+* @HERITIA-RDC/leadership
+
+# Configuration GitHub
+/.github/ @HERITIA-RDC/infrastructure
 
 # Documentation
-/docs/ @HERITIA/documentation-team
+/docs/ @HERITIA-RDC/documentation
 
-# Frontend
-/web/ @HERITIA/frontend-team
+# Modèles de documents
+/templates/ @HERITIA-RDC/documentation
 
-# Backend
-/api/ @HERITIA/backend-team
+# Labels GitHub
+/labels/ @HERITIA-RDC/infrastructure
 
-# Design
-/design/ @HERITIA/design-team
-
-# Intelligence Artificielle
-/ai/ @HERITIA/ai-team
-
-# Infrastructure
-/.github/ @HERITIA/devops-team
-
-# Standards
-/templates/ @HERITIA/core-team
-
-# Configuration
-/labels/ @HERITIA/devops-team
+# README principal
+README.md @HERITIA-RDC/leadership
