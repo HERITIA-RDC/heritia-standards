@@ -1,1 +1,68 @@
+name: "Documentation"
+description: "Créer une tâche liée à la documentation."
+title: "[DOCS] "
+labels: ["documentation"]
 
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de décrire clairement la modification documentaire souhaitée.
+
+  - type: input
+    id: title
+    attributes:
+      label: Titre
+      description: Résumez la documentation concernée.
+      placeholder: "Exemple : Mise à jour du Guide Git"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type de documentation
+      options:
+        - README
+        - Guide
+        - Architecture
+        - API
+        - Tutoriel
+        - Standards
+        - Autre
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Décrivez précisément ce qui doit être ajouté ou modifié.
+      placeholder: "Expliquez les changements..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Pourquoi cette modification est-elle nécessaire ?
+      placeholder: "Expliquez la raison..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Références
+      description: Liens ou ressources utiles.
+      placeholder: "Ajoutez les références..."
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Vérification
+      options:
+        - label: J'ai vérifié que cette documentation n'existe pas déjà.
+          required: true
+        - label: Les informations fournies sont complètes.
+          required: true
