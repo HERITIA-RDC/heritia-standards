@@ -1,4 +1,4 @@
-name: "✨ Nouvelle fonctionnalité"
+name: "Nouvelle fonctionnalité"
 description: "Proposer ou planifier une nouvelle fonctionnalité."
 title: "[FEATURE] "
 labels: ["feature"]
@@ -14,7 +14,7 @@ body:
     id: feature-name
     attributes:
       label: Nom de la fonctionnalité
-      placeholder: Exemple : Système de favoris
+      placeholder: 'Exemple : Système de favoris'
     validations:
       required: true
 
