@@ -1,10 +1,10 @@
-# {{PROJECT_NAME}}
+# HERITIA-RDC (LE JEU DE LA MEMOIRE)
 
 > Modèle officiel de repository pour l'organisation **HERITIA**.
 
 ## À propos
 
-**{{PROJECT_NAME}}** fait partie de l'écosystème HERITIA.
+**HERITIA-RDC** fait partie de l'écosystème HERITIA.
 
 Ce repository possède une responsabilité clairement définie et s'intègre dans l'architecture globale du projet.
 
