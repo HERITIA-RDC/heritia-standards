@@ -1,10 +1,10 @@
-# HERITIA-RDC (LE JEU DE LA MEMOIRE)
+# {{PROJECT_NAME}}
 
 > Modèle officiel de repository pour l'organisation **HERITIA**.
 
 ## À propos
 
-**HERITIA-RDC** fait partie de l'écosystème HERITIA.
+**{{PROJECT_NAME}}** fait partie de l'écosystème HERITIA.
 
 Ce repository possède une responsabilité clairement définie et s'intègre dans l'architecture globale du projet.
 
@@ -106,4 +106,3 @@ Pour signaler une vulnérabilité, consultez :
 Ce projet est distribué sous la licence indiquée dans :
 
 `LICENSE.md`
-
